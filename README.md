@@ -1,3 +1,4 @@
+Very good readme overall! Please keep in mind that the links for the video demo and the design doc were missing. 
 
 # Web Development P1 – Personal Homepage
 
