@@ -8,6 +8,7 @@ import {
 } from "./ui.js";
 
 function setupThemeToggle() {
+  // you use js-theme-toggle here but themeToggle in other pages consider using the same name 
   const btn = document.querySelector(".js-theme-toggle");
   const current = getSavedTheme();
 
